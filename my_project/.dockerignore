@@ -1,0 +1,10 @@
+.github/
+__pycache__/
+auth/__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.venv
+venv
+venv/
+script/
